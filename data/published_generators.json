@@ -788,5 +788,25 @@
     "peak_w": 9500,
     "ts_amps": 30,
     "date": "2026-12-01"
+  },
+  {
+    "generator_name": "Duromax Tri Fuel Xp13000Hxt Generator",
+    "slug": "duromax-tri-fuel-xp13000hxt-generator-wattage-transfer-switch-calculator",
+    "title": "Duromax Tri Fuel Xp13000Hxt Generator Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running watts (10,100W gas / 9,090W propane), AC starting surge LRA, 50A transfer switch wire size (6/3 + 8/1 AWG (50-Amp Heavy-Duty STW Pure Copper Cord)), and fuel runtime for Duromax Tri Fuel Xp13000Hxt Generator.",
+    "run_w": 10100,
+    "peak_w": 13000,
+    "ts_amps": 50,
+    "date": "2026-12-04"
+  },
+  {
+    "generator_name": "Is Duromax A Good Engine",
+    "slug": "is-duromax-a-good-engine-wattage-transfer-switch-calculator",
+    "title": "Is Duromax A Good Engine Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running watts (7,400W gas / 6,660W propane), AC starting surge LRA, 30A transfer switch wire size (10/4 AWG (30-Amp SJTW/STW Pure Copper Cord)), and fuel runtime for Is Duromax A Good Engine.",
+    "run_w": 7400,
+    "peak_w": 9500,
+    "ts_amps": 30,
+    "date": "2026-12-04"
   }
 ]
