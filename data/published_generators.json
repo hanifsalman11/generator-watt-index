@@ -838,5 +838,25 @@
     "peak_w": 14500,
     "ts_amps": 50,
     "date": "2026-12-08"
+  },
+  {
+    "generator_name": "Heat Pump",
+    "slug": "heat-pump-wattage-transfer-switch-calculator",
+    "title": "Heat Pump Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running vs starting surge watts, 30A/50A transfer switch wire gauge, and gas/propane consumption for Heat Pump.",
+    "run_w": 7400,
+    "peak_w": 9500,
+    "ts_amps": 30,
+    "date": "2026-12-12"
+  },
+  {
+    "generator_name": "Duromax Xp13000Eh Fuel Consumption",
+    "slug": "duromax-xp13000eh-fuel-consumption-wattage-transfer-switch-calculator",
+    "title": "Duromax Xp13000Eh Fuel Consumption Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running vs starting surge watts, 30A/50A transfer switch wire gauge, and gas/propane consumption for Duromax Xp13000Eh Fuel Consumption.",
+    "run_w": 10100,
+    "peak_w": 13000,
+    "ts_amps": 50,
+    "date": "2026-12-12"
   }
 ]
