@@ -858,5 +858,15 @@
     "peak_w": 13000,
     "ts_amps": 50,
     "date": "2026-12-12"
+  },
+  {
+    "generator_name": "Gas Furnace",
+    "slug": "gas-furnace-wattage-transfer-switch-calculator",
+    "title": "Gas Furnace Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running watts (7,400W gas / 6,660W propane), AC starting surge LRA, 30A transfer switch wire size (10/4 AWG (30-Amp SJTW/STW Pure Copper Cord)), and fuel runtime for Gas Furnace.",
+    "run_w": 7400,
+    "peak_w": 9500,
+    "ts_amps": 30,
+    "date": "2026-12-18"
   }
 ]
