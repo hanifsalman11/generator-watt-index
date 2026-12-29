@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/generator-watt-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Duromax Tri Fuel Generator 13000 Wattage, Transfer Switch & Fuel Burn Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-generator-13000-wattage-transfer-switch-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-generator-13000-wattage-transfer-switch-calculator.html</guid>
+      <description>Calculate exact running watts (10,100W gas / 9,090W propane), AC starting surge LRA, 50A transfer switch wire size (6/3 + 8/1 AWG (50-Amp Heavy-Duty STW Pure Copper Cord)), and fuel runtime for Duromax Tri Fuel Generator 13000.</description>
+    </item>
+    <item>
       <title>A Gas Furnace Wattage, Transfer Switch & Fuel Burn Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/generator-watt-index/a-gas-furnace-wattage-transfer-switch-calculator.html</link>
       <guid>https://hanifsalman11.github.io/generator-watt-index/a-gas-furnace-wattage-transfer-switch-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-xp13000hxt-wattage-transfer-switch-calculator.html</link>
       <guid>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-xp13000hxt-wattage-transfer-switch-calculator.html</guid>
       <description>Calculate exact running watts (10,100W gas / 9,090W propane), AC starting surge LRA, 50A transfer switch wire size (6/3 + 8/1 AWG (50-Amp Heavy-Duty STW Pure Copper Cord)), and fuel runtime for Duromax Tri Fuel Xp13000Hxt.</description>
-    </item>
-    <item>
-      <title>Duromax Tri Fuel Inverter Wattage, Transfer Switch & Fuel Burn Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-inverter-wattage-transfer-switch-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/generator-watt-index/duromax-tri-fuel-inverter-wattage-transfer-switch-calculator.html</guid>
-      <description>Calculate exact running watts (7,400W gas / 6,660W propane), AC starting surge LRA, 30A transfer switch wire size (10/4 AWG (30-Amp SJTW/STW Pure Copper Cord)), and fuel runtime for Duromax Tri Fuel Inverter.</description>
     </item>
   </channel>
 </rss>
