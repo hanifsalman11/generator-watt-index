@@ -888,5 +888,15 @@
     "peak_w": 13000,
     "ts_amps": 50,
     "date": "2026-12-29"
+  },
+  {
+    "generator_name": "Westinghouse Wgen 14500 Tfc",
+    "slug": "westinghouse-wgen-14500-tfc-wattage-transfer-switch-calculator",
+    "title": "Westinghouse Wgen 14500 Tfc Wattage, Transfer Switch & Fuel Burn Calculator (2026)",
+    "description": "Calculate exact running watts (11,300W gas / 10,170W propane), AC starting surge LRA, 50A transfer switch wire size (6/3 + 8/1 AWG (50-Amp Heavy-Duty STW Pure Copper Cord)), and fuel runtime for Westinghouse Wgen 14500 Tfc.",
+    "run_w": 11300,
+    "peak_w": 14500,
+    "ts_amps": 50,
+    "date": "2026-12-30"
   }
 ]
